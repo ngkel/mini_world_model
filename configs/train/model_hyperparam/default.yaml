@@ -1,0 +1,32 @@
+frame_encoder:
+  patch_size: 14
+  embed_dim: 192
+  depth: 6
+  num_heads: 3
+  mlp_ratio: 4
+  qkv_bias: true
+  layer_norm_eps: 1.0e-6
+  img_size: 224
+  num_classes: 0
+  global_pool: false
+
+action_encoder:
+  input_dim: 10
+  smoothed_dim: 10
+  emb_dim: 192
+  mlp_scale: 4
+
+predictor:
+  num_frames: ${training_hyperparam.history_size}
+  observation_dim: 192
+  cond_dim: 192
+  embed_dim: 192
+  causal_depth: 6
+  num_heads: 16
+  dim_head: null
+  mlp_dim: 2048
+  layer_norm_eps: 1.0e-6
+  dropout: 0.1
+  attn_dropout: null
+  mlp_dropout: null
+  output_dim: null

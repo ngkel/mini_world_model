@@ -1,5 +1,11 @@
 # mini_world_model
 
+## Experiment Objectives
+
+1. Implement LeWM from scratch to make sure the model architecture is understood.
+2. Replace ViT with CRATE.
+3. Explore, with CRATE replacing ViT, whether attention patterns can enable unsupervised video segmentation.
+
 ## Experiment Output Structure
 
 Each training run from `train.py` creates a timestamped run directory under:

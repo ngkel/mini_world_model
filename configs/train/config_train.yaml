@@ -1,0 +1,8 @@
+defaults:
+  - model_hyperparam: default
+  - training_hyperparam: default
+  - _self_
+
+project: mini_world_model
+seed: 3072
+device: auto

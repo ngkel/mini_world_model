@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Hydra outputs and local overrides
+outputs/
+multirun/
+configs/paths/local.yaml
+
+# Checkpoints and logs (under STABLEWM_HOME by default)
+*.pt
+
+# .cursor
+.cursor/

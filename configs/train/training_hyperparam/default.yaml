@@ -1,0 +1,49 @@
+history_size: 1
+num_preds: 1
+num_epochs: 10
+max_steps_per_epoch: null
+train_split: 0.9
+checkpoint_every_n_epochs: 1
+
+optimizer:
+  lr: 5.0e-5
+  weight_decay: 1.0e-3
+
+sigreg:
+  coeff: 0.09
+  knots: 17
+  num_proj: 1024
+  max_t: 3.0
+
+dataset:
+  name: tworoom
+  cache_dir: ${oc.env:STABLEWM_HOME,""}
+  frameskip: 5
+  keys_to_load: ["pixels", "action", "proprio"]
+  keys_to_cache: ["action", "proprio"]
+
+dataloader:
+  batch_size: 128
+  num_workers: 0
+  pin_memory: true
+  shuffle: true
+  drop_last: true
+
+preprocess:
+  resize_hw: [224, 224]
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+
+wandb:
+  enabled: true
+  project: ${project}
+  entity: null
+  mode: online
+  log_every_n_steps: 50
+  watch_log: gradients
+  watch_log_freq: 50
+
+output:
+  root_dir: outputs
+  checkpoint_dirname: checkpoints
+  wandb_dirname: wandb
