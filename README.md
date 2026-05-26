@@ -5,6 +5,7 @@
 1. Implement LeWM from scratch to make sure the model architecture is understood.
 2. Replace ViT with CRATE.
 3. Explore, with CRATE replacing ViT, whether attention patterns can enable unsupervised video segmentation.
+4. Familiarize myself with Hydra and wandb for efficient experiment tracking
 
 ## Experiment Output Structure
 
